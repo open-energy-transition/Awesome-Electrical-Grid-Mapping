@@ -410,6 +410,7 @@ Our own country-by-country research into the size of the world's transmission gr
 * [RESTOR Hydro Map](https://restor.eref-europe.org/)
 * (Albania;Bosnia & Herzegovina;Kosovo;North Macedonia;Montenegro;Serbia) [Transmission grid in the Western Balkans](https://wb6energyprospect.com/maps.php?mapa=6) (2025) (proprietary) (map)
 * (Finland;Norway;Sweden) [Svenska kraftnät](https://www.svk.se/en/national-grid/map-of-the-national-grid/) (2025) (map)
+* (Germany;Austria;Switzerland;Denmark) [EU C&I BESS Grid Compliance Reference](https://github.com/Linker-Technology-GmbH/eu-ci-bess-grid-reference) (2026) (cc-by-4.0) (dataset)
 
 #### National-level Projects and Resources
 * (Albania) [Albania Transmission system](https://ost.al/en/transmission-system/description-of-the-transmission-system/) (proprietary) (capacitydata) (map) (report)
