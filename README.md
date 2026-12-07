@@ -62,6 +62,7 @@ Our own country-by-country research into the size of the world's transmission gr
 * [DOE Global Energy Storage Database](https://gesdb.sandia.gov/projects.html) (dataset)
 * [GloHydroRes](https://zenodo.org/records/14526360) - A global dataset combining open-source hydropower plant and reservoir data.
 * [Global Dam Watch](https://www.globaldamwatch.org/)
+* [InfoPlatform.ai Grid - power plants for about 230 countries and areas, substations by voltage for seven, with the source and licence of each record](https://grid.infoplatform.ai/) (2026) (map) (dataset)
 
 <!-- END COLLAPSE -->
 
