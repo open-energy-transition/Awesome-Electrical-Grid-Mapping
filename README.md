@@ -930,6 +930,8 @@ Our own country-by-country research into the size of the world's transmission gr
 * [Portal Energetico America Latina --- generators, oil/gas pipelines, coal terminals, LNG import/export terminals](https://portalenergetico.org/es/map/) (map)
 * [Latin America Energy Outlook Interactive Map](https://www.iea.org/data-and-statistics/data-tools/latin-america-energy-outlook-interactive-map) (Based on OpenStreetMap Data) (2023) (map)
 * [INFRAESTRUCTURA ENERGÉTICA LATAM](https://sig.upme.gov.co/portal/apps/experiencebuilder/experience/?id=1cb0108edbcb48aca70a838db3db6d89&page=Infraestructura-el%C3%A9ctrica&views=LATAM)
+* [CondorGrid - interactive map of power plants, substations and transmission lines with their owners, 28 countries of Latin America and the Caribbean](https://condorgrid.com/explorar) (2026) (map)
+* [CondorGrid open data - power plants, substations, transmission lines and pipelines of Brazil, Chile, Argentina, Peru, Colombia and Bolivia, with a link to each asset](https://condorgrid.com/datos-abiertos) (2026) (cc-by-4.0) (dataset)
 
 #### National-level projects and resources
 * (Argentina) [Electric Generation and Transportation Maps](http://datos.energia.gob.ar/dataset/generacion-transporte-electrico)
