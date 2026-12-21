@@ -634,6 +634,7 @@ Our own country-by-country research into the size of the world's transmission gr
 * (United Kingdom) [SP Energy Networks - Capacity Heat Maps](https://www.spenergynetworks.co.uk/pages/mapping_data.aspx) (capacitydata) (map) (dataset)
 * (United Kingdom) [SP Energy Networks - SP Distribution Heat Map](https://www.spenergynetworks.co.uk/pages/sp_distribution_heat_maps.aspx) (capacitydata) (map)
 * (United Kingdom) [GB Grid Data - Cross-DNO Network Capacity Map](https://griddata.uk/) (capacitydata) (map)
+* (United Kingdom) [Solar Grid Check - UK Substation Proximity & DNO Headroom Screener](https://solargridcheck.co.uk/) (2026) (capacitydata) (map)
 * (United Kingdom) (Northern Ireland) [NIE Networks - Capacity Map](https://www.nienetworks.co.uk/connections/capacity-map) (capacitydata) (map)
 * (United Kingdom) [NESO - Transmission Entry Capacity (TEC) Register](https://www.neso.energy/data-portal/transmission-entry-capacity-tec-register) (2026) (NESO Open Data Licence) (capacitydata) (dataset)
 
