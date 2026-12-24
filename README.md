@@ -1284,7 +1284,7 @@ Top 25 of 131 countries with data. Sheet last updated 2025-11-25.
 | 7 | Canada | 158,322 | – | – |  |
 | 8 | Germany | 133,300 | – | 2024 | [source](https://data.bundesnetzagentur.de/Bundesnetzagentur/SharedDocs/Mediathek/Monitoringberichte/MonitoringberichtEnergie2024.pdf) |
 | 9 | Mexico | 110,846 | 55,878 | 2023 | [source](https://www.gob.mx/sener/documentos/informe-pormenorizado-sobre-el-desempeno-y-las-tendencias-de-la-industria-electrica-nacional) |
-| 10 | France | 105,575 | 49,763 | 2024 | [source](https://odre.opendatasoft.com/explore/dataset/evolutions-regionales-longueurs-circuits-rte/table/) |
+| 10 | France | 105,575 | 49,763 | 2024 | [source](https://odre.opendatasoft.com/explore/dataset/longueurs-nationales-annuelles-circuits-rte/table/?sort=annee) |
 | 11 | Saudi Arabia | 99,793 | – | 2024 | [source](https://www.se.com.sa/en/Whoweare/National-Grid-SA/Introduction) |
 | 12 | South Africa | 83,912 | 32,599 | 2025 | [source](https://www.eskom.co.za/wp-content/uploads/2025/10/Eskom-integrated-report-2025.pdf) |
 | 13 | Australia | 82,984 | 29,371 | 2024 | [source](https://digital.atlas.gov.au/datasets/digitalatlas::electricity-transmission-lines/about) |
