@@ -1401,6 +1401,7 @@ Our own country-by-country research into the size of the world's transmission gr
 * [Purdue University - Introduction to Transmission Lines](https://www.youtube.com/watch?v=vair5b23j7M)
 * [Comparison between HVAC and HVDC transmission system](https://www.youtube.com/watch?v=l9nHs8e0WUg)
 * [Transmission Line Parameters](http://web.ecs.baylor.edu/faculty/lee/ELC4340/Lecture%20note/Chapter4_GSO5.pdf)
+* [OpenFlux - Line parameters from the tower geometry](https://openflux.eu/engineer/line-parameters) (2026) (Apache 2.0): calculator for R, X and C per kilometre from the conductor positions, with bundles and earth wires
 
 #### Grid Design
 * [A Field Guide To Transmission Lines](https://hackaday.com/2019/06/11/a-field-guide-to-transmission-lines/)
